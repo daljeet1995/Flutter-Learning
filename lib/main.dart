@@ -1,23 +1,23 @@
 import 'package:flutter/material.dart';
+import 'app_screen/table_screen.dart';
 
 void main() {
-  runApp(
-    MaterialApp(
-      debugShowCheckedModeBanner: true,
-      title: "My App Title",
+  runApp(HomeScreen());
+}
+
+class HomeScreen extends StatelessWidget {
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
+      debugShowCheckedModeBanner: false,
+      title: 'My App Title',
       home: Scaffold(
-        appBar: AppBar(title: Text("1My App Bar")),
-        body: Material(
-          color: Colors.lightBlueAccent,
-          child: Center(
-            child: Text(
-              "Hello World",
-              textDirection: TextDirection.ltr,
-              style: TextStyle(color: Colors.white, fontSize: 50.0),
-            ),
-          ),
+        appBar: AppBar(
+          title: Text('My AppBar'),
+          centerTitle: true,
         ),
+        body: MyTable(),
       ),
-    )
-  );
+    );
+  }
 }
